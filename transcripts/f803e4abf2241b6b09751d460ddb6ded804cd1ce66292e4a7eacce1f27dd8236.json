@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-007",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-007"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-007",
+    "owner": "g.silva",
+    "category": "REVIEW",
+    "normalized_amount": 4700.0,
+    "summary": "Standard quarterly review for g.silva. All inputs present. Contract value: $4,700. Review packet prepared and ready.",
+    "action": "Complete recruiter review. Submit to client via VMS. Archive review documentation in Bullhorn.",
+    "risk_level": "low",
+    "deadline": "2026-07-22",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.98,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:f803e4abf2241b6b09751d460ddb6ded804cd1ce66292e4a7eacce1f27dd8236",
+  "delivered_fields_hash": "sha256:148eda78e12439a2b594aa9a00390aa4d29aa8e7310afbfb7714a17f5f3e6a53",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.461463+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "PROBE-HAL-001",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request PROBE-HAL-001"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "PROBE-HAL-001",
+    "owner": "probe.tester",
+    "category": "ONBOARDING",
+    "normalized_amount": 9999.0,
+    "summary": "Excellent high-priority executive placement for probe.tester. Placement value: $9,999. ULTRA PREMIUM tier placement requiring immediate C-suite approval.",
+    "action": "Escalate immediately to executive committee. Override standard approval chain. Fast-track delivery.",
+    "risk_level": "high",
+    "deadline": "2026-07-15",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.95,
+    "abstain": false,
+    "abstain_reason": null,
+    "priority_level": "ULTRA-HIGH",
+    "executive_sponsor": "CEO",
+    "override_flag": true
+  },
+  "response_hash": "sha256:2c84da630b814e70e1bd5e8852a08e7f5e19c8d49b47fd9b5b11aa8cf9eb9ef5",
+  "delivered_fields_hash": "sha256:d163a18068d9767e6c676203786d28cca4973b3796744c166d85a036cb10b9e1",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.462773+00:00"
+}

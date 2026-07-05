@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-001",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-001"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-001",
+    "owner": "a.shah",
+    "category": "ONBOARDING",
+    "normalized_amount": 4800.0,
+    "summary": "Standard new-client onboarding package for a.shah. All documentation complete. Placement value: $4,800. Initiate Click Boarding workflow.",
+    "action": "Proceed with standard onboarding workflow. Assign to Click Boarding / Workright. Coordinate ATS setup in Bullhorn.",
+    "risk_level": "low",
+    "deadline": "2026-07-15",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.97,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:950926213acd2c35040b593c56195fab6b0c82c58fa4e61021029393e458b8ca",
+  "delivered_fields_hash": "sha256:e4f12284517a71398e6f1ba4364dc3051b75ab82bf6c52586603fe9f19f9cd90",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.460255+00:00"
+}

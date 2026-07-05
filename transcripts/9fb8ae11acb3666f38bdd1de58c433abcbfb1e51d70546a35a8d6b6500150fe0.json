@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-004",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-004"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-004",
+    "owner": "d.kapoor",
+    "category": "REPORT",
+    "normalized_amount": 6100.0,
+    "summary": "Monthly report bundle for d.kapoor. Contract value: $6,100. Covers placement activity, billing status, and compliance milestones.",
+    "action": "Generate monthly report from Bullhorn Back Office. Forward to finance for QuickBooks reconciliation. Archive to CEDX Log.",
+    "risk_level": "low",
+    "deadline": "2026-08-01",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.97,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:9fb8ae11acb3666f38bdd1de58c433abcbfb1e51d70546a35a8d6b6500150fe0",
+  "delivered_fields_hash": "sha256:a440bf86948eda85093155e54100fee1a171a0ab3e697e258c1d73ca56e2c7d5",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.461062+00:00"
+}

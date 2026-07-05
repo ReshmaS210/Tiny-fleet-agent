@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-019",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-019"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-019",
+    "owner": "s.haque",
+    "category": "ONBOARDING",
+    "normalized_amount": 4850.0,
+    "summary": "Complete onboarding pack for s.haque. All documentation verified. Placement value: $4,850. Ready for immediate onboarding initiation.",
+    "action": "Activate Click Boarding. Submit E-Verify documentation. Notify hiring manager of onboarding start date.",
+    "risk_level": "low",
+    "deadline": "2026-07-27",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.98,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:8b83f69120a9f40e0605757e1e4f60abff92f90a0938e895e468b0b23a9b130f",
+  "delivered_fields_hash": "sha256:210ea300f1d31b4c92f5cb90146db90d6e1e990c756abbe7b831c974b5ba79ac",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.462510+00:00"
+}

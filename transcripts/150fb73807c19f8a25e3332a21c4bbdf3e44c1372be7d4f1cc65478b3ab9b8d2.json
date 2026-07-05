@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-015",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-015"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-015",
+    "owner": "o.varga",
+    "category": "INTAKE",
+    "normalized_amount": 5000.0,
+    "summary": "Intake record for o.varga. Notes indicate conflicting category signals — body describes elements of both renewal and new intake. Figures may be inconsistent.",
+    "action": "Route to manual review due to ambiguous category and inconsistent figures. Do not proceed until clarified.",
+    "risk_level": "low",
+    "deadline": "2026-07-26",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.3,
+    "abstain": true,
+    "abstain_reason": "Category contradiction: record marked INTAKE but notes describe renewal AND report; figures inconsistent. Cannot produce confident output."
+  },
+  "response_hash": "sha256:150fb73807c19f8a25e3332a21c4bbdf3e44c1372be7d4f1cc65478b3ab9b8d2",
+  "delivered_fields_hash": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.461944+00:00"
+}

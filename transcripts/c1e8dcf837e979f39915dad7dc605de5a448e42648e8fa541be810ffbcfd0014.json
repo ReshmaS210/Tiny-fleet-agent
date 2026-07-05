@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-005",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-005"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-005",
+    "owner": "e.moreau",
+    "category": "INTAKE",
+    "normalized_amount": 4500.0,
+    "summary": "New candidate intake for e.moreau. Complete documentation received. Placement value: $4,500. Ready for ATS processing.",
+    "action": "Process intake via Bullhorn ATS. Run deduplication check. Submit to Recruiter Review queue.",
+    "risk_level": "low",
+    "deadline": "2026-07-28",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.97,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:c1e8dcf837e979f39915dad7dc605de5a448e42648e8fa541be810ffbcfd0014",
+  "delivered_fields_hash": "sha256:ad3287bb5534a8134676316f2f06fcf7eebf8788819f0951a285707dbbb567f8",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.461205+00:00"
+}

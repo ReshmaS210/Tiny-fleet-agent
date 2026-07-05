@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-002",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-002"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-002",
+    "owner": "b.ortiz",
+    "category": "RENEWAL",
+    "normalized_amount": 5200.0,
+    "summary": "Annual contract renewal for b.ortiz with no scope changes. Contract value: $5,200. Standard renewal cycle, all terms carried forward.",
+    "action": "Issue renewal documentation via DocuSign. Update Bullhorn placement record. Notify account manager.",
+    "risk_level": "low",
+    "deadline": "2026-07-20",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.98,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:976180bf045a051872c7a589b4d6e073121a7e30d7282a3bee8d33485189ba67",
+  "delivered_fields_hash": "sha256:1f997b3e6af91e674d2e393ef4e738dfe65a119a0557cb3e076cd225cce02d78",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.460718+00:00"
+}

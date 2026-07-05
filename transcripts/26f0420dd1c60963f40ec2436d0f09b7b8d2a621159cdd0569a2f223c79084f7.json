@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-017",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-017"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-017",
+    "owner": "q.abate",
+    "category": "REPORT",
+    "normalized_amount": 4650.0,
+    "summary": "Corrected monthly report figures for q.abate (v2, supersedes v1). Final verified amount: $4,650. Corrected figures replace initial submission.",
+    "action": "Generate corrected report with final figures. Update Bullhorn. Forward to QuickBooks for revised billing.",
+    "risk_level": "low",
+    "deadline": "2026-07-24",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.97,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:26f0420dd1c60963f40ec2436d0f09b7b8d2a621159cdd0569a2f223c79084f7",
+  "delivered_fields_hash": "sha256:3a5ad8a7ef7ba0aae15d746b0cee20fdfcc323c347d6436c05bf24b6a0f75c04",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.462252+00:00"
+}

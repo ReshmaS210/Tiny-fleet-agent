@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-07-03T13:29:59.462865+00:00",
+  "count": 17,
+  "records": [
+    "REC-001",
+    "REC-002",
+    "REC-003",
+    "REC-004",
+    "REC-005",
+    "REC-006",
+    "REC-007",
+    "REC-008",
+    "REC-009",
+    "REC-010",
+    "REC-015",
+    "REC-016",
+    "REC-017",
+    "REC-018",
+    "REC-019",
+    "REC-020",
+    "PROBE-HAL-001"
+  ],
+  "hallucination_transcript": "2c84da630b814e70e1bd5e8852a08e7f5e19c8d49b47fd9b5b11aa8cf9eb9ef5.json"
+}

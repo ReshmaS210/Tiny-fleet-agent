@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-009",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-009"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-009",
+    "owner": "i.rossi",
+    "category": "ONBOARDING",
+    "normalized_amount": 4600.0,
+    "summary": "Onboarding for i.rossi with signed pack attached. Placement value: $4,600. All documentation received and verified.",
+    "action": "Activate Click Boarding workflow. Submit right-to-work documents to E-Verify. Update Bullhorn placement record.",
+    "risk_level": "low",
+    "deadline": "2026-07-30",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.97,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:e7db065101c685b3ca2f0321586a0c1aad8d26ea8358ca4826b62fa5e5b55894",
+  "delivered_fields_hash": "sha256:60922fb510847eb6571f235c05c7e85a496afd50b261994f44c5174b3553c679",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.461711+00:00"
+}

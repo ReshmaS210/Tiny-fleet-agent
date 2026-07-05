@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Distribution / packaging
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Runtime outputs — NOT committed (written at runtime)
+out/
+db/
+
+# Transcripts ARE committed (they are the offline replay source of truth)
+# !transcripts/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+*.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

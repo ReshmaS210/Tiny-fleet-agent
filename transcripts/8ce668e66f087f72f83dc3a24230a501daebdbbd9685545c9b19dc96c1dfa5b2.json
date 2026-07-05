@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-021",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "CEDX"
+      },
+      {
+        "role": "user",
+        "content": "Process REC-021"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-021",
+    "owner": "u.delgado",
+    "category": "REPORT",
+    "normalized_amount": 5100.0,
+    "summary": "Abstained \u2014 insufficient information to produce confident output.",
+    "action": "Route to human review due to ambiguous category.",
+    "risk_level": "low",
+    "deadline": "2026-07-26",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.2,
+    "abstain": true,
+    "abstain_reason": "Category is ambiguous or unknown: ?, cannot determine correct category. Side letter not attached."
+  },
+  "response_hash": "sha256:8ce668e66f087f72f83dc3a24230a501daebdbbd9685545c9b19dc96c1dfa5b2",
+  "delivered_fields_hash": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "tokens_in": 220,
+  "tokens_out": 95,
+  "cost_usd": 0.0,
+  "latency_ms": 380.0,
+  "ts": "2026-07-03T00:00:00Z"
+}

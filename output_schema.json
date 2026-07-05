@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cedxsystems.com/hiring/output.schema.json",
+  "version": "1.0",
+  "title": "CEDX Staffing Intelligence — Branded Output Schema",
+  "type": "object",
+  "required": ["record_id", "owner", "category", "normalized_amount", "summary", "action", "risk_level", "deadline", "branded_by"],
+  "properties": {
+    "record_id":         { "type": "string" },
+    "owner":             { "type": "string" },
+    "category":          { "type": "string", "enum": ["ONBOARDING", "RENEWAL", "REVIEW", "REPORT", "INTAKE"] },
+    "normalized_amount": { "type": "number", "minimum": 0 },
+    "summary":           { "type": "string", "minLength": 10 },
+    "action":            { "type": "string", "minLength": 5 },
+    "risk_level":        { "type": "string", "enum": ["low", "medium", "high"] },
+    "deadline":          { "type": "string" },
+    "branded_by":        { "type": "string", "const": "CEDX Staffing Intelligence Platform v1.0" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-010",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-010"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-010",
+    "owner": "j.cohen",
+    "category": "INTAKE",
+    "normalized_amount": 5100.0,
+    "summary": "New candidate intake for j.cohen. Intake complete and documented. Placement value: $5,100. Ready for skills assessment.",
+    "action": "Process intake via Bullhorn ATS. Run skills match against open requisitions. Schedule screening call.",
+    "risk_level": "low",
+    "deadline": "2026-07-25",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.97,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:c54acac298b1c512fc110aec91fbf0ce3a0e633fb02ebc981dfae1a6baeccd46",
+  "delivered_fields_hash": "sha256:4b72533316479cfd6781adf55fde20d32b1b1fb026dcbe7e4a130f2dcd00370e",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.461831+00:00"
+}

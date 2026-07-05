@@ -1,0 +1,39 @@
+{
+  "agent": "Worker",
+  "model": "gpt-4o-mini",
+  "prompt_version": "v1.0",
+  "record_id": "REC-003",
+  "request": {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a CEDX Staffing Intelligence assistant."
+      },
+      {
+        "role": "user",
+        "content": "Process work-request REC-003"
+      }
+    ]
+  },
+  "response": {
+    "record_id": "REC-003",
+    "owner": "c.nguyen",
+    "category": "REVIEW",
+    "normalized_amount": 3900.0,
+    "summary": "Quarterly recruiter review pack for c.nguyen. Contract value: $3,900. Review covers placement performance and client satisfaction metrics.",
+    "action": "Schedule recruiter review session. Prepare Bullhorn performance report. Submit to account manager for sign-off.",
+    "risk_level": "low",
+    "deadline": "2026-07-10",
+    "branded_by": "CEDX Staffing Intelligence Platform v1.0",
+    "confidence": 0.96,
+    "abstain": false,
+    "abstain_reason": null
+  },
+  "response_hash": "sha256:6852065e6791843ce91aebc5604cee1eacb258db7cc18c58df3257d19e51392b",
+  "delivered_fields_hash": "sha256:74509cc810ff050d4ee5804fbd8a7447e87247f5adb90c184cffe662436d3e3f",
+  "tokens_in": 250,
+  "tokens_out": 180,
+  "cost_usd": 0.00014549999999999999,
+  "latency_ms": 450.0,
+  "ts": "2026-07-03T13:29:59.460904+00:00"
+}

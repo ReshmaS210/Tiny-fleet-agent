@@ -1,0 +1,32 @@
+{
+  "_comment": "Declarative field-rename map. Source field -> canonical field. SCHEMA_DRIFT is detected when a source uses a key listed here instead of the canonical key.",
+  "version": "1.0",
+  "mappings": {
+    "value": "amount",
+    "fee": "amount",
+    "contract_value": "amount",
+    "placement_fee": "amount",
+    "billing_amount": "amount",
+    "amt": "amount",
+    "due_date": "deadline",
+    "due": "deadline",
+    "expiry": "deadline",
+    "expiration": "deadline",
+    "requestor": "owner",
+    "requester": "owner",
+    "submitted_by": "owner",
+    "type": "category",
+    "request_type": "category",
+    "work_type": "category",
+    "rev": "version",
+    "ver": "version",
+    "record_id": "id",
+    "req_id": "id",
+    "request_id": "id",
+    "comment": "notes",
+    "description": "notes",
+    "remarks": "notes"
+  },
+  "required_canonical_fields": ["id", "owner", "deadline", "amount", "category"],
+  "optional_canonical_fields": ["version", "notes"]
+}
